@@ -591,3 +591,10 @@ html[lang="hi"] .label{letter-spacing:.02em}
   .h-phone{display:flex;width:auto;height:auto;border:0;border-radius:0}
   .h-phone span{display:inline}
 }
+
+/* GST details */
+.hero-reg{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;margin-top:20px;font-size:.88rem;font-weight:600;color:var(--white)}
+.hero-reg svg{width:18px;height:18px;padding:3px;border-radius:50%;background:var(--orange);color:var(--navy);flex:none}
+.hero-reg .mono{font-weight:500;color:var(--on-navy-2);font-size:.82rem}
+.hero-reg+.hero-call{margin-top:8px}
+.f-gst{color:var(--white);font-weight:500;letter-spacing:.02em}
